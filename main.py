@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 import json, subprocess, sys
 
-BIN = ".build/release/python-macos-ondevice-integllignece"
+BIN = ".build/release/python-macos-ondevice-intelligence"
 
 def call(method, params, timeout=30):
     req = {"method": method, "params": params}

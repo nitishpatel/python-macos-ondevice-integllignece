@@ -28,7 +28,7 @@ swift build -c release
 The binary will be located at:
 
 ```
-.build/release/python-macos-ondevice-integllignece
+.build/release/python-macos-ondevice-intelligence
 ```
 
 ---
@@ -39,7 +39,7 @@ The binary will be located at:
 
 ```bash
 echo '{"method":"respondText","params":{"prompt":"Say hi"}}' \
-| .build/release/python-macos-ondevice-integllignece
+| .build/release/python-macos-ondevice-intelligence
 ```
 
 Output:
@@ -63,7 +63,7 @@ echo '{
     "prompt": "Title: CLI; Summary: Test; Priority: high; Tags: swift, ai"
   }
 }' \
-| .build/release/python-macos-ondevice-integllignece
+| .build/release/python-macos-ondevice-intelligence
 ```
 
 Output (matches struct in Swift):
@@ -91,7 +91,7 @@ Output (matches struct in Swift):
 import subprocess, json
 
 proc = subprocess.Popen(
-    [".build/release/python-macos-ondevice-integllignece", "--serve"],
+    [".build/release/python-macos-ondevice-intelligence", "--serve"],
     stdin=subprocess.PIPE,
     stdout=subprocess.PIPE,
     text=True
