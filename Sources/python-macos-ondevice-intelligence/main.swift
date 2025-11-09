@@ -30,7 +30,7 @@ func readLines() -> [String] {
 
 func encodableToJSONObject<T: Encodable>(_ value: T) -> Any {
     let encoder = JSONEncoder()
-    if #available(macOS 10.15, *) {
+    if #available(macOS 11.0, *) {
         encoder.outputFormatting = [.withoutEscapingSlashes]
     }
     guard let d = try? encoder.encode(value) else { return ["_encodingError": "Failed to encode Encodable"] }
