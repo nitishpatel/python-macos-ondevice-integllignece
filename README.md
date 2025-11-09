@@ -4,7 +4,7 @@ A Swift command-line tool that exposes Apple's on-device **FoundationModels** (L
 
 ## Overview
 
-This tool provides a bridge between Python applications and Apple's FoundationModels framework, enabling you to use on-device LLM capabilities from Python scripts. It supports both text generation and guided (structured) generation, with optional session management for efficient multi-request usage.
+This tool provides a bridge between Python applications and Apple's [FoundationModels](https://developer.apple.com/documentation/foundationmodels) framework, enabling you to use on-device LLM capabilities from Python scripts. It supports both text generation and guided (structured) generation, with optional session management for efficient multi-request usage.
 
 ### Features
 
@@ -20,6 +20,8 @@ This tool provides a bridge between Python applications and Apple's FoundationMo
 - **Swift 5.10+**
 - **Xcode 16+ SDK** (or whichever version includes FoundationModels)
 - **Python 3.9+** (for examples; the CLI itself is pure Swift)
+
+For more information about FoundationModels, see the [official Apple documentation](https://developer.apple.com/documentation/foundationmodels).
 
 ## Installation
 
@@ -324,6 +326,8 @@ struct Extraction: Codable {
 - **Sessions:** Stored in-memory; not persisted across CLI restarts
 - **Threading:** Uses DispatchQueue for thread-safe session access
 - **Availability:** All FoundationModels code is gated behind `@available(macOS 26.0, *)`
+
+For detailed information about the FoundationModels API, see the [Apple FoundationModels documentation](https://developer.apple.com/documentation/foundationmodels).
 
 ## Future Work
 
